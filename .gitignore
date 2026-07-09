@@ -1,0 +1,15 @@
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+
+# Build output
+Debug/
+Release/
+x64/
+x86/
+build/
+
+# User files
+*.user
+*.suo
